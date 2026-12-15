@@ -42,7 +42,6 @@ Pertanyaan → Embedding pertanyaan → FAISS / BM25
 │   ├── 1_rag_ingestion.ipynb
 │   ├── 2_rag_retrieval.ipynb
 │   ├── 3_rag_main.ipynb
-│   └── 3_rag_main 2.ipynb
 ├── vector_store_index/      # Artefak lokal; dibuat saat ingestion
 ├── requirements.txt
 └── .env.example
@@ -54,8 +53,7 @@ Pertanyaan → Embedding pertanyaan → FAISS / BM25
 | --- | --- |
 | `1_rag_ingestion.ipynb` | Membaca dan membersihkan dokumen, membuat chunk, embedding, serta index FAISS dan metadata chunk. |
 | `2_rag_retrieval.ipynb` | Memuat index hasil ingestion dan menguji semantic search, BM25, hybrid search, serta re-ranking. |
-| `3_rag_main.ipynb` | Contoh alur RAG yang memakai index dari ingestion untuk retrieval lalu menjawab dengan Gemini. |
-| `3_rag_main 2.ipynb` | Eksperimen end-to-end terpisah yang membangun embedding Gemini, index dan chunk sendiri dari dokumen knowledge base. |
+| `3_rag_main.ipynb` | Eksperimen end-to-end terpisah yang membangun embedding Gemini, index dan chunk sendiri dari dokumen knowledge base. |
 
 > Notebook merupakan eksperimen yang berkembang dan tidak semuanya menggunakan konfigurasi dokumen/model yang sama. Ikuti alur notebook yang sesuai dan periksa nama folder sumber yang digunakan sebelum menjalankan.
 
@@ -101,5 +99,3 @@ Notebook yang memanggil Gemini memerlukan API key.
 1. Buka `notebook/1_rag_ingestion.ipynb` dan jalankan sel secara berurutan. Notebook membaca dokumen dari `knowledge_base/` dan membuat artefak di `vector_store_index/`.
 2. Buka `notebook/2_rag_retrieval.ipynb` untuk memuat artefak tersebut dan menjalankan eksperimen pencarian.
 3. Untuk pipeline jawaban end-to-end yang memakai index tersebut, siapkan API key lalu jalankan `notebook/3_rag_main.ipynb`.
-
-`notebook/3_rag_main 2.ipynb` adalah eksperimen mandiri terpisah. Jalankan sel dari atas secara berurutan; notebook ini melakukan embedding menggunakan Gemini dan membangun index serta `chunk.json` di `vector_store_index/`. Sel pemanggilan fungsi jawaban juga memerlukan variabel model generasi `MODEL_JAWAB` yang sesuai.
