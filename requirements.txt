@@ -1,0 +1,12 @@
+langchain-text-splitters
+faiss-cpu
+numpy
+python-dotenv
+google-genai
+sentence-transformers
+pymupdf
+python-docx
+pandas
+openpyxl
+langchain-community
+rank_bm25

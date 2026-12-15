@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv/
+.vscode
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+vector_store_index/
+index_literakeu.faiss
+chunk.json
